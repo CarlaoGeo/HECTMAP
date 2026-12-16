@@ -21,7 +21,7 @@
             border-radius: 8px;
             box-shadow: 0 0 10px rgba(0,0,0,0.1);
         }
-        h1, h2 {
+        h1, h2, h3 {
             color: #333;
         }
         a {
@@ -30,6 +30,10 @@
         }
         a:hover {
             text-decoration: underline;
+        }
+        .lang {
+            text-align: right;
+            font-size: 0.95em;
         }
         .step {
             margin-bottom: 15px;
@@ -44,58 +48,63 @@
 </head>
 <body>
     <div class="container">
+        <p class="lang"><a href="#pt">Português</a> · <a href="#en">English</a></p>
+
+        <section id="pt">
         <h1>Exclusão de Conta e Dados - HECTMAP</h1>
-        <p><strong>Desenvolvedor:</strong> Carlos Eduardo</p>
-        <p><strong>Nome do App:</strong> HECTMAP</p>
+        <p><strong>Aplicativo:</strong> HECTMAP</p>
+        <p><strong>Desenvolvedor:</strong> Carlos Eduardo de Lima Carvalho (Almac Geo)</p>
+        <p><strong>Última atualização:</strong> 15 de dezembro de 2026</p>
 
         <hr>
 
-        <h2>Como funciona a "conta" no HECTMAP?</h2>
-        <p>
-            O aplicativo HECTMAP utiliza o sistema de autenticação "Login com Google" para verificar a identidade do usuário e autorizar o acesso. <strong>Nós não criamos uma conta separada para você em nossos servidores e não armazenamos suas informações pessoais</strong>, como nome, e-mail ou foto de perfil.
-        </p>
-        <p>
-            Os dados coletados (nome e e-mail) são utilizados unicamente durante o processo de login e são descartados em seguida.
-        </p>
+        <h2>Que dados o HECTMAP guarda?</h2>
+        <p>O login no HECTMAP é opcional. Se você entrar com a sua Conta Google, o Firebase Authentication (serviço do Google) guarda o seu <strong>nome</strong>, <strong>e-mail</strong>, <strong>link da foto de perfil</strong> e o <strong>identificador da conta (UID)</strong>. Se você usa o app sem conta (modo offline), nenhum dado pessoal seu fica guardado em servidores.</p>
+        <p>Os polígonos, os arquivos KML/GeoJSON e as preferências ficam <strong>apenas no seu aparelho</strong> ou nos locais para onde você mesmo os exporta. Nós não temos acesso a eles.</p>
+
+        <h2>Como pedir a exclusão da sua conta e dos seus dados</h2>
+        <div class="step"><strong>1.</strong> Envie um e-mail para <a href="mailto:carlosedulc17077@gmail.com?subject=Excluir%20conta%20HECTMAP">carlosedulc17077@gmail.com</a> com o assunto <strong>"Excluir conta HECTMAP"</strong>.</div>
+        <div class="step"><strong>2.</strong> Envie a partir do mesmo endereço de e-mail da Conta Google que você usa no HECTMAP, para confirmarmos que a conta é sua.</div>
+        <div class="step"><strong>3.</strong> Nós excluímos a sua conta do Firebase em até <strong>30 dias</strong> e respondemos confirmando a exclusão.</div>
 
         <div class="highlight">
-            <h2>Aviso sobre o Teste Fechado (Beta)</h2>
-            <p>
-                Durante a fase de teste fechado, o acesso ao HECTMAP é restrito a uma lista de utilizadores pré-autorizados. O sistema de login verifica se o e-mail do utilizador está nesta lista de permissões.
-            </p>
-            <p>
-                <strong>Esta verificação será removida na versão pública do aplicativo.</strong> Após o lançamento oficial na Google Play Store, qualquer pessoa poderá aceder ao HECTMAP utilizando a sua Conta Google.
-            </p>
+            <p><strong>Também no seu aparelho:</strong> para apagar os dados guardados no celular, toque em Configurações → Conta → <strong>Sair da conta</strong> (apaga os dados de login) ou desinstale o app (apaga tudo, inclusive os polígonos). Se quiser, você também pode remover o acesso do HECTMAP à sua Conta Google em <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">myaccount.google.com/permissions</a>.</p>
         </div>
 
-        <h2>Como solicitar a exclusão da sua conta e dados</h2>
-        <p>
-            Como não armazenamos seus dados, o processo de "exclusão de conta" consiste em revogar o acesso que você concedeu ao HECTMAP através da sua Conta Google. Ao fazer isso, o aplicativo não terá mais permissão para acessar suas informações básicas de perfil.
-        </p>
-        <p>Siga os passos abaixo:</p>
-        <div class="step">
-            <strong>1.</strong> Acesse a página de segurança da sua Conta Google clicando neste link: <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">https://myaccount.google.com/permissions</a>
-        </div>
-        <div class="step">
-            <strong>2.</strong> Faça login na Conta Google que você utiliza para acessar o HECTMAP, se solicitado.
-        </div>
-        <div class="step">
-            <strong>3.</strong> Na secção "Apps de terceiros com acesso à sua conta", encontre o aplicativo <strong>HECTMAP</strong> na lista.
-        </div>
-        <div class="step">
-            <strong>4.</strong> Clique em <strong>HECTMAP</strong> e, em seguida, clique no botão <strong>"Remover acesso"</strong>.
+        <h2>Quais dados são excluídos e quais são mantidos?</h2>
+        <p><strong>Excluídos:</strong> nome, e-mail, link da foto de perfil e identificador da conta (UID) guardados no Firebase.</p>
+        <p><strong>Mantidos:</strong> nenhum dado da sua conta. Guardamos apenas a troca de e-mails do seu pedido, como registro de que a exclusão foi feita.</p>
+        <p>Mais detalhes na <a href="https://carlaogeo.github.io/HECTMAP/">Política de Privacidade</a>.</p>
+        </section>
+
+        <hr>
+
+        <section id="en">
+        <h1>Account and Data Deletion - HECTMAP</h1>
+        <p><strong>App:</strong> HECTMAP</p>
+        <p><strong>Developer:</strong> Carlos Eduardo de Lima Carvalho (Almac Geo)</p>
+        <p><strong>Last updated:</strong> December 15, 2026</p>
+
+        <hr>
+
+        <h2>What data does HECTMAP keep?</h2>
+        <p>Signing in to HECTMAP is optional. If you sign in with your Google Account, Firebase Authentication (a Google service) stores your <strong>name</strong>, <strong>email</strong>, <strong>profile photo link</strong> and <strong>account identifier (UID)</strong>. If you use the app without an account (offline mode), no personal data of yours is kept on servers.</p>
+        <p>Polygons, KML/GeoJSON files and preferences stay <strong>only on your device</strong> or wherever you export them. We have no access to them.</p>
+
+        <h2>How to request deletion of your account and data</h2>
+        <div class="step"><strong>1.</strong> Email <a href="mailto:carlosedulc17077@gmail.com?subject=Delete%20HECTMAP%20account">carlosedulc17077@gmail.com</a> with the subject <strong>"Delete HECTMAP account"</strong>.</div>
+        <div class="step"><strong>2.</strong> Send it from the same email address as the Google Account you use in HECTMAP, so we can confirm the account is yours.</div>
+        <div class="step"><strong>3.</strong> We delete your account from Firebase within <strong>30 days</strong> and reply to confirm the deletion.</div>
+
+        <div class="highlight">
+            <p><strong>On your device too:</strong> to delete the data kept on your phone, tap Settings → Account → <strong>Sign out</strong> (deletes the sign-in data) or uninstall the app (deletes everything, including your polygons). You can also remove HECTMAP's access to your Google Account at <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">myaccount.google.com/permissions</a>.</p>
         </div>
 
-        <h2>Quais dados são excluídos?</h2>
-        <p>
-            Ao remover o acesso, você revoga a permissão do aplicativo HECTMAP de acessar suas informações básicas do Google (nome, e-mail, foto de perfil). Como não mantemos cópias desses dados, nenhuma informação pessoal sua permanecerá connosco.
-        </p>
-        <p>
-            Todos os dados de medição de áreas (polígonos, arquivos KML, etc.) são criados e armazenados localmente no seu dispositivo ou exportados por você. Nós não temos acesso a esses ficheiros.
-        </p>
-
-        <p>Se tiver alguma dúvida, por favor, entre em contato pelo e-mail: carlosedulc17077@gmail.com</p>
+        <h2>Which data is deleted and which is kept?</h2>
+        <p><strong>Deleted:</strong> name, email, profile photo link and account identifier (UID) stored in Firebase.</p>
+        <p><strong>Kept:</strong> no account data. We only keep the email exchange about your request, as a record that the deletion was done.</p>
+        <p>More details in the <a href="https://carlaogeo.github.io/HECTMAP/#en">Privacy Policy</a>.</p>
+        </section>
     </div>
 </body>
 </html>
-
